@@ -1,0 +1,7 @@
+streamlit
+openai
+google-generativeai
+apify-client
+python-dotenv
+PyMuPDF
+requests
