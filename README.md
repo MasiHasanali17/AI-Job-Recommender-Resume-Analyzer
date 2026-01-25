@@ -18,9 +18,9 @@ pip install -r requirements.txt
 
 
 OPENAI_API_KEY=your_openai_key
-GEMINI_API_KEY=your_gemini_key
-APIFY_API_TOKEN=your_apify_token
+GEMINI_API_KEY=your_gem........
  
 ### 3. Start the Streamlit app
 
 streamlit run app.py
+
